@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S.M. Relojería | Alta Relojería &amp; Piezas Exclusivas</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo-sm.jpg" />
+  <meta name="description" content="S.M. Relojería: alta relojería suiza, colecciones exclusivas Rolex, Patek Philippe, Richard Mille, Cartier, Hublot, Dama y Tecno. Ofertas privadas y asesoría VIP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       ENTRANCE ANIMATION / LUXURY PRELOADER
+       ========================================================= -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-curtain preloader-curtain--top"></div>
+    <div class="preloader-curtain preloader-curtain--bottom"></div>
+    <div class="preloader-center">
+      <div class="watch-ring">
+        <svg class="watch-ring-svg" viewBox="0 0 220 220" aria-hidden="true">
+          <circle class="ring-track" cx="110" cy="110" r="102" />
+          <circle class="ring-progress" cx="110" cy="110" r="102" />
+          <g class="ring-ticks">
+            <line x1="110" y1="4" x2="110" y2="14" />
+            <line x1="110" y1="206" x2="110" y2="216" />
+            <line x1="4" y1="110" x2="14" y2="110" />
+            <line x1="206" y1="110" x2="216" y2="110" />
+          </g>
+        </svg>
+        <div class="preloader-logo-wrap">
+          <img src="assets/logo-sm.jpg" alt="S.M. Relojería" class="preloader-logo" />
+        </div>
+      </div>
+      <div class="preloader-text">
+        <span class="preloader-brand">S.M. RELOJERÍA</span>
+        <span class="preloader-tagline">PRECISIÓN · DISTINCIÓN · LEGADO</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOP ANNOUNCEMENT TICKER (DYNAMIC MARQUEE)
+       ========================================================= -->
+  <div class="announcement-bar" aria-label="Novedades y beneficios S.M. Relojería">
+    <div class="announcement-marquee">
+      <div class="announcement-track">
+        <span class="ticker-item"><span class="announcement-dot"></span><strong>VENTA PRIVADA:</strong> Hasta <strong>25% OFF</strong> en piezas seleccionadas <a href="#ofertas" class="announcement-link">Ver Ofertas →</a></span>
+        <span class="ticker-sep">◆</span>
+        <span class="ticker-item"><strong>ENVÍOS A TODO EL PAÍS</strong> · Entrega rápida y asegurada</span>
+        <span class="ticker-sep">◆</span>
+        <span class="ticker-item"><strong>GARANTÍA DE POR VIDA</strong> en respaldo técnico S.M. Relojería</span>
+        <span class="ticker-sep">◆</span>
+        <span class="ticker-item"><strong>PROGRAMA MAYORISTA:</strong> Después de <strong>4 compras</strong> accedes a precios de mayorista</span>
+        <span class="ticker-sep">◆</span>
+        <span class="ticker-item"><strong>ESTUCHE DE LUJO INCLUIDO</strong> en cada reloj · Desde <strong>$75.000 COP</strong></span>
+        <span class="ticker-sep">◆</span>
+
+        <!-- Duplicated seamlessly for infinite loop -->
+        <span class="ticker-item"><span class="announcement-dot"></span><strong>VENTA PRIVADA:</strong> Hasta <strong>25% OFF</strong> en piezas seleccionadas <a href="#ofertas" class="announcement-link">Ver Ofertas →</a></span>
+        <span class="ticker-sep">◆</span>
+        <span class="ticker-item"><strong>ENVÍOS A TODO EL PAÍS</strong> · Entrega rápida y asegurada</span>
+        <span class="ticker-sep">◆</span>
+        <span class="ticker-item"><strong>GARANTÍA DE POR VIDA</strong> en respaldo técnico S.M. Relojería</span>
+        <span class="ticker-sep">◆</span>
+        <span class="ticker-item"><strong>PROGRAMA MAYORISTA:</strong> Después de <strong>4 compras</strong> accedes a precios de mayorista</span>
+        <span class="ticker-sep">◆</span>
+        <span class="ticker-item"><strong>ESTUCHE DE LUJO INCLUIDO</strong> en cada reloj · Desde <strong>$75.000 COP</strong></span>
+        <span class="ticker-sep">◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       HEADER / NAVIGATION
+       ========================================================= -->
+  <header id="header" class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-lockup" aria-label="S.M. Relojería Inicio">
+        <img src="assets/logo-sm.jpg" alt="Logo S.M. Relojería" class="header-logo" />
+        <div class="brand-name-wrap">
+          <span class="brand-title">S.M. RELOJERÍA</span>
+          <span class="brand-sub">MAISON HORLOGÈRE</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#marcas" class="nav-link">Marcas</a>
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#ofertas" class="nav-link nav-link--gold">Ofertas VIP</a>
+        <a href="#ubicacion" class="nav-link">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="openSearchBtn" class="icon-btn" aria-label="Buscar reloj">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+
+        <button id="openCartBtn" class="cart-btn" aria-label="Abrir carrito de compras">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="20" r="1.5" />
+            <circle cx="18" cy="20" r="1.5" />
+            <path d="M2.5 3.5h2.7l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h9.8a1.5 1.5 0 0 0 1.4-1.1l1.4-6.3H6.1" />
+          </svg>
+          <span class="cart-label">Carrito</span>
+          <span id="cartCount" class="cart-badge">0</span>
+        </button>
+
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileNav" class="mobile-nav">
+      <a href="#inicio" class="mobile-nav-link">Inicio</a>
+      <a href="#marcas" class="mobile-nav-link">Marcas</a>
+      <a href="#catalogo" class="mobile-nav-link">Catálogo</a>
+      <a href="#ofertas" class="mobile-nav-link">Ofertas VIP</a>
+      <a href="#ubicacion" class="mobile-nav-link">Cómo Llegar</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO SECTION (BLACK, GOLD & WHITE LUXURY)
+       ========================================================= -->
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-particles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title hero-title--impact reveal-hero">
+            DOMINA <br />
+            CADA <br />
+            <span class="text-gold-shimmer">SEGUNDO</span>
+          </h1>
+          <div class="hero-cta-minimal reveal-hero">
+            <a href="#catalogo" class="btn btn-gold">
+              Ver Catálogo
+              <span class="btn-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-hero">
+          <div class="hero-orbit" aria-hidden="true">
+            <div class="orbit-ring orbit-ring--outer"></div>
+            <div class="orbit-ring orbit-ring--gear"></div>
+            <div class="orbit-ring orbit-ring--inner"></div>
+          </div>
+          <div id="heroTiltStage" class="hero-watch-frame hero-watch-stage">
+            <div class="hero-watch-halo" aria-hidden="true"></div>
+            <img src="assets/hero-watch.svg" alt="Reloj Tourbillon Oro y Negro S.M. Relojería" class="hero-watch-img" />
+            <div class="hero-live-second-hand" aria-hidden="true"></div>
+            <div class="hero-glass-sheen" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BRANDS MARQUEE & HOUSE SELECTOR (PURE WHITE)
+         ========================================================= -->
+    <section id="marcas" class="brands-section">
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+          <span>ROLEX</span><span class="diamond">◆</span>
+          <span>PATEK PHILIPPE</span><span class="diamond">◆</span>
+          <span>RICHARD MILLE</span><span class="diamond">◆</span>
+          <span>CARTIER</span><span class="diamond">◆</span>
+          <span>HUBLOT</span><span class="diamond">◆</span>
+          <span>COLECCIÓN DAMA</span><span class="diamond">◆</span>
+          <span>LÍNEA TECNO</span><span class="diamond">◆</span>
+          <span>ROLEX</span><span class="diamond">◆</span>
+          <span>PATEK PHILIPPE</span><span class="diamond">◆</span>
+          <span>RICHARD MILLE</span><span class="diamond">◆</span>
+          <span>CARTIER</span><span class="diamond">◆</span>
+          <span>HUBLOT</span><span class="diamond">◆</span>
+          <span>COLECCIÓN DAMA</span><span class="diamond">◆</span>
+          <span>LÍNEA TECNO</span><span class="diamond">◆</span>
+        </div>
+      </div>
+
+      <div class="container section-pad">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-kicker">NUESTRAS CASAS &amp; COLECCIONES</span>
+          <h2 class="section-title">Marcas de Prestigio Mundial</h2>
+          <p class="section-desc">
+            Selecciona una firma o categoría para filtrar inmediatamente nuestro catálogo curado.
+          </p>
+        </div>
+
+        <div class="brands-grid reveal-on-scroll" id="brandCardsGrid">
+          <button class="brand-card" data-brand-jump="CARTIER">
+            <span class="brand-card-num">01</span>
+            <h3 class="brand-card-name">CARTIER</h3>
+            <p class="brand-card-sub">Elegancia geométrica parisina</p>
+            <span class="brand-card-cta">Ver piezas →</span>
+          </button>
+
+          <button class="brand-card" data-brand-jump="DAMA">
+            <span class="brand-card-num">02</span>
+            <h3 class="brand-card-name">DAMA</h3>
+            <p class="brand-card-sub">Alta joyería y delicadeza femenina</p>
+            <span class="brand-card-cta">Ver piezas →</span>
+          </button>
+
+          <button class="brand-card" data-brand-jump="HUBLOT">
+            <span class="brand-card-num">03</span>
+            <h3 class="brand-card-name">HUBLOT</h3>
+            <p class="brand-card-sub">El arte de la fusión moderna</p>
+            <span class="brand-card-cta">Ver piezas →</span>
+          </button>
+
+          <button class="brand-card" data-brand-jump="PATEK">
+            <span class="brand-card-num">04</span>
+            <h3 class="brand-card-name">PATEK</h3>
+            <p class="brand-card-sub">Tradición ginebrina atemporal</p>
+            <span class="brand-card-cta">Ver piezas →</span>
+          </button>
+
+          <button class="brand-card" data-brand-jump="RICHARD">
+            <span class="brand-card-num">05</span>
+            <h3 class="brand-card-name">RICHARD</h3>
+            <p class="brand-card-sub">Ingeniería vanguardista extrema</p>
+            <span class="brand-card-cta">Ver piezas →</span>
+          </button>
+
+          <button class="brand-card" data-brand-jump="ROLEX">
+            <span class="brand-card-num">06</span>
+            <h3 class="brand-card-name">ROLEX</h3>
+            <p class="brand-card-sub">La corona de la precisión</p>
+            <span class="brand-card-cta">Ver piezas →</span>
+          </button>
+
+          <button class="brand-card brand-card--wide" data-brand-jump="TECNO">
+            <span class="brand-card-num">07</span>
+            <h3 class="brand-card-name">TECNO</h3>
+            <p class="brand-card-sub">Smartwatches de lujo &amp; conectividad premium</p>
+            <span class="brand-card-cta">Ver piezas →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXCLUSIVE OFFERS SECTION (OBSIDIAN BLACK & GOLD)
+         ========================================================= -->
+    <section id="ofertas" class="offers-section">
+      <div class="container section-pad">
+        <div class="offers-banner reveal-on-scroll">
+          <div class="offers-banner-left">
+            <span class="section-kicker section-kicker--gold">OPORTUNIDAD PRIVADA</span>
+            <h2 class="section-title section-title--light">Ofertas Exclusivas de Temporada</h2>
+            <p class="offers-lead">
+              Descuentos directos en piezas seleccionadas con entrega inmediata y estuche de presentación incluido.
+            </p>
+          </div>
+
+          <div class="countdown-box" aria-label="Tiempo restante de ofertas">
+            <span class="countdown-label">LA SELECCIÓN TERMINA EN:</span>
+            <div class="countdown-grid">
+              <div class="count-cell">
+                <span id="cdDays" class="count-num">02</span>
+                <span class="count-unit">DÍAS</span>
+              </div>
+              <span class="count-sep">:</span>
+              <div class="count-cell">
+                <span id="cdHours" class="count-num">14</span>
+                <span class="count-unit">HRS</span>
+              </div>
+              <span class="count-sep">:</span>
+              <div class="count-cell">
+                <span id="cdMins" class="count-num">38</span>
+                <span class="count-unit">MIN</span>
+              </div>
+              <span class="count-sep">:</span>
+              <div class="count-cell">
+                <span id="cdSecs" class="count-num">45</span>
+                <span class="count-unit">SEG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="offersGrid" class="offers-grid reveal-on-scroll">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FULL INTERACTIVE CATALOG (GALLERY WHITE)
+         ========================================================= -->
+    <section id="catalogo" class="catalog-section">
+      <div class="container section-pad">
+        <div class="catalog-top reveal-on-scroll">
+          <div>
+            <span class="section-kicker">COLECCIÓN COMPLETA</span>
+            <h2 class="section-title">Catálogo S.M. Relojería</h2>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="search-inline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <input id="catalogSearch" type="search" placeholder="Buscar modelo o marca..." aria-label="Buscar modelo o marca" />
+            </div>
+
+            <select id="catalogSort" class="sort-select" aria-label="Ordenar relojes">
+              <option value="featured">Destacados</option>
+              <option value="offers">Solo Ofertas</option>
+              <option value="price-asc">Precio: Menor a Mayor</option>
+              <option value="price-desc">Precio: Mayor a Menor</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="filterPills" class="filter-pills reveal-on-scroll" role="tablist" aria-label="Filtrar por marca">
+          <button class="filter-pill active" data-filter="ALL">Todos</button>
+          <button class="filter-pill" data-filter="OFERTAS">✦ Ofertas</button>
+          <button class="filter-pill" data-filter="CARTIER">Cartier</button>
+          <button class="filter-pill" data-filter="DAMA">Dama</button>
+          <button class="filter-pill" data-filter="HUBLOT">Hublot</button>
+          <button class="filter-pill" data-filter="PATEK">Patek</button>
+          <button class="filter-pill" data-filter="RICHARD">Richard</button>
+          <button class="filter-pill" data-filter="ROLEX">Rolex</button>
+          <button class="filter-pill" data-filter="TECNO">Tecno</button>
+        </div>
+
+        <div id="catalogGrid" class="catalog-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+
+        <div id="emptyState" class="empty-state hidden">
+          <p>No encontramos piezas con ese criterio. Prueba otra marca o limpia el buscador.</p>
+          <button id="resetFiltersBtn" class="btn btn-dark">Ver toda la colección</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TRUST, LUXURY EXPERIENCE & CONVERSION (PURE WHITE)
+         ========================================================= -->
+    <section id="experiencia" class="trust-section">
+      <div class="container section-pad">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-kicker">EXCELENCIA EN CADA DETALLE</span>
+          <h2 class="section-title">La Experiencia S.M. Relojería</h2>
+        </div>
+
+        <div class="trust-grid reveal-on-scroll">
+          <article class="trust-card">
+            <div class="trust-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2 4 6v6c0 5.5 3.4 9.6 8 11 4.6-1.4 8-5.5 8-11V6l-8-4Z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Garantía Certificada</h3>
+            <p>Cada reloj pasa por inspección técnica rigurosa y cuenta con respaldo directo de S.M. Relojería.</p>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="7" width="18" height="13" rx="2" />
+                <path d="M16 7V5a4 4 0 0 0-8 0v2" />
+              </svg>
+            </div>
+            <h3>Presentación de Lujo</h3>
+            <p>Entregamos cada pieza en estuche premium listo para regalo o colección privada.</p>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 12h14l4 4v3H3v-7Z" />
+                <circle cx="7.5" cy="19.5" r="1.5" />
+                <circle cx="17.5" cy="19.5" r="1.5" />
+                <path d="M3 8h9v4H3z" />
+              </svg>
+            </div>
+            <h3>Envío Asegurado 24/48h</h3>
+            <p>Despachos rápidos, discretos y con seguimiento en tiempo real hasta la puerta de tu hogar.</p>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z" />
+              </svg>
+            </div>
+            <h3>Asesoría Concierge VIP</h3>
+            <p>Atención personalizada por WhatsApp para ayudarte a elegir la pieza ideal o conseguir referencias exclusivas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LOCATION & INTERACTIVE ROUTE MAP (BLACK & GOLD)
+         ========================================================= -->
+    <section id="ubicacion" class="location-section">
+      <div class="container section-pad">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-kicker section-kicker--gold">VISITA NUESTRO PUNTO FÍSICO</span>
+          <h2 class="section-title section-title--light">Cómo Llegar a S.M. Relojería</h2>
+          <p class="location-subtitle">
+            Encuéntranos fácilmente y vive la experiencia de probarte tus relojes favoritos en persona.
+          </p>
+        </div>
+
+        <div class="location-grid reveal-on-scroll">
+          <div class="location-card">
+            <div class="location-pin-header">
+              <div class="radar-pin" aria-hidden="true">
+                <span class="radar-wave"></span>
+                <span class="radar-core">📍</span>
+              </div>
+              <div>
+                <span class="location-badge">SEDE PRINCIPAL</span>
+                <h3 class="location-address">MZ 13 CS 150<br />Villa Elisa, Cuba</h3>
+              </div>
+            </div>
+
+            <div class="location-details">
+              <div class="location-detail-item">
+                <span>Horario de Atención</span>
+                <strong>Lunes a Sábado · 9:00 AM – 8:00 PM</strong>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://maps.app.goo.gl/ijW2crRQDfqpNizj9"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-gold btn-full"
+              >
+                Abrir Ruta en Google Maps →
+              </a>
+
+              <div class="location-actions-row">
+                <a
+                  href="https://waze.com/ul?q=Mz%2013%20Villa%20Elisa%20Cuba%20Pereira&navigate=yes"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-outline-light btn-sm"
+                  style="flex:1;"
+                >
+                  Ir con Waze
+                </a>
+                <button id="copyAddressBtn" type="button" class="btn btn-outline-light btn-sm" style="flex:1;">
+                  Copiar Dirección
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <div class="map-toolbar">
+              <span class="map-live-tag"><span class="live-dot"></span> UBICACIÓN EXACTA</span>
+              <button id="toggleMapThemeBtn" type="button" class="map-theme-btn">
+                ✦ Cambiar a Vista Estándar
+              </button>
+            </div>
+
+            <iframe
+              id="smMapFrame"
+              class="map-iframe map-iframe--luxury"
+              title="Mapa de ubicación S.M. Relojería MZ 13 CS 150 Villa Elisa Cuba"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Mz%2013%20Cs%20150%20Villa%20Elisa%20Cuba%20Pereira&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+
+            <!-- Exact Golden Pin Centered on Map -->
+            <div class="map-gold-pin" aria-hidden="true">
+              <span class="map-gold-pin-label">S.M. RELOJERÍA</span>
+              <span class="map-gold-pin-pulse"></span>
+              <svg class="map-gold-pin-svg" viewBox="0 0 48 60" fill="none">
+                <defs>
+                  <linearGradient id="pinGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FFF2B2" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#9C7A1C" />
+                  </linearGradient>
+                </defs>
+                <path d="M24 2C12.4 2 3 11.4 3 23c0 15.2 21 34 21 34s21-18.8 21-34C45 11.4 35.6 2 24 2Z" fill="url(#pinGold)" stroke="#070708" stroke-width="2.5"/>
+                <circle cx="24" cy="23" r="9.5" fill="#070708" stroke="#FFF2B2" stroke-width="1.5"/>
+                <circle cx="24" cy="23" r="4" fill="#D4AF37"/>
+              </svg>
+            </div>
+
+            <div class="map-corner-overlay">
+              <span>S.M. RELOJERÍA</span>
+              <strong>MZ 13 CS 150 · VILLA ELISA CUBA</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIP CLUB / PRIVATE CONCIERGE BANNER
+         ========================================================= -->
+    <section class="vip-section">
+      <div class="container vip-inner reveal-on-scroll">
+        <div class="vip-content">
+          <span class="section-kicker section-kicker--gold">CÍRCULO PRIVADO S.M.</span>
+          <h2 class="vip-title">Recibe Acceso Anticipado a Nuevos Ingresos y Ofertas Relámpago</h2>
+          <p class="vip-desc">
+            Únete a nuestra lista exclusiva y obtén un <strong>bono de bienvenida</strong> en tu primera adquisición.
+          </p>
+        </div>
+
+        <form id="vipForm" class="vip-form">
+          <input type="email" id="vipEmail" required placeholder="Tu correo electrónico..." aria-label="Correo electrónico para club VIP" />
+          <button type="submit" class="btn btn-gold">Unirme al Club</button>
+        </form>
+        <p id="vipSuccess" class="vip-success hidden">✦ Bienvenido al Círculo Privado S.M. Relojería. Tu acceso VIP está activo.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-lockup">
+          <img src="assets/logo-sm.jpg" alt="S.M. Relojería" class="header-logo" />
+          <div class="brand-name-wrap">
+            <span class="brand-title">S.M. RELOJERÍA</span>
+            <span class="brand-sub">MAISON HORLOGÈRE</span>
+          </div>
+        </div>
+        <p class="footer-about">
+          Curaduría exclusiva de relojería de lujo, ediciones icónicas y tecnología vestible de alta gama.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Colecciones</h4>
+        <ul>
+          <li><a href="#catalogo" data-footer-brand="ROLEX">Rolex</a></li>
+          <li><a href="#catalogo" data-footer-brand="PATEK">Patek Philippe</a></li>
+          <li><a href="#catalogo" data-footer-brand="RICHARD">Richard Mille</a></li>
+          <li><a href="#catalogo" data-footer-brand="CARTIER">Cartier</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Más Líneas</h4>
+        <ul>
+          <li><a href="#catalogo" data-footer-brand="HUBLOT">Hublot</a></li>
+          <li><a href="#catalogo" data-footer-brand="DAMA">Colección Dama</a></li>
+          <li><a href="#catalogo" data-footer-brand="TECNO">Línea Tecno</a></li>
+          <li><a href="#ofertas">Ofertas VIP</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Atención al Cliente</h4>
+        <ul>
+          <li>Lun - Sáb: 9:00 AM - 8:00 PM</li>
+          <li>Envíos a todo el país</li>
+          <li><a href="https://wa.me/573245545339?text=Hola%20S.M.%20Relojer%C3%ADa%2C%20quiero%20recibir%20asesor%C3%ADa" target="_blank" rel="noopener">WhatsApp: +57 324 554 5339 →</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 S.M. Relojería. Todos los derechos reservados.</span>
+      <span>
+        Blanco · Negro · Oro ·
+        <a href="admin.html" style="color: var(--gold-bright); text-decoration: underline; margin-left: 0.4rem;">Panel Admin</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       QUICK VIEW MODAL
+       ========================================================= -->
+  <div id="quickViewModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button id="closeModalBtn" class="modal-close" aria-label="Cerrar vista rápida">✕</button>
+      <div class="modal-body">
+        <div class="modal-img-wrap">
+          <span id="modalBadge" class="product-badge"></span>
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-info">
+          <span id="modalBrand" class="modal-brand"></span>
+          <h3 id="modalTitle" class="modal-title"></h3>
+          <div class="modal-price-row">
+            <span id="modalPrice" class="modal-price"></span>
+            <span id="modalOldPrice" class="modal-old-price"></span>
+          </div>
+          <p id="modalDesc" class="modal-desc"></p>
+
+          <div class="modal-actions">
+            <button id="modalAddToCart" class="btn btn-gold btn-full">Agregar al Carrito</button>
+            <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-dark btn-full">
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SLIDE-OVER SHOPPING CART (CART DRAWER)
+       ========================================================= -->
+  <div id="cartDrawer" class="cart-drawer-overlay hidden" role="dialog" aria-modal="true" aria-label="Carrito de compras">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <div>
+          <span class="section-kicker">TU SELECCIÓN</span>
+          <h3>Carrito de Compras</h3>
+        </div>
+        <button id="closeCartBtn" class="modal-close" aria-label="Cerrar carrito">✕</button>
+      </div>
+
+      <div id="cartItems" class="cart-items">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-summary-row">
+          <span>Ahorro en ofertas</span>
+          <strong id="cartSavings" class="text-gold">$0</strong>
+        </div>
+        <div class="cart-summary-row cart-summary-total">
+          <span>Total estimado</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+
+        <button id="checkoutWhatsappBtn" class="btn btn-gold btn-full">
+          Finalizar Pedido por WhatsApp →
+        </button>
+        <button id="checkoutReserveBtn" class="btn btn-outline-dark btn-full">
+          Solicitar Reserva VIP
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP CONCIERGE & TOAST
+       ========================================================= -->
+  <a
+    href="https://wa.me/573245545339?text=Hola%20S.M.%20Relojer%C3%ADa%2C%20quiero%20recibir%20asesor%C3%ADa"
+    target="_blank"
+    rel="noopener"
+    class="whatsapp-float"
+    aria-label="Recibir Asesoría por WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2a9.9 9.9 0 0 0-8.44 15.1L2 22l5.05-1.56A9.92 9.92 0 1 0 12.04 2Zm5.78 14.08c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.24.6.82 2.02.9 2.17.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.07.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z" />
+    </svg>
+    <span>Recibir Asesoría</span>
+  </a>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="supabase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
